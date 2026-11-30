@@ -30,14 +30,14 @@ function setLanguage(lang) {
     // Actualizar título y meta tags si lo deseas
     // (Opcional, pero recomendado para SEO)
     if (lang === 'en') {
-        document.title = "Jose Ferrús Aparicio | Agentic Software Engineer - Available for Remote Work";
-        document.querySelector('meta[name="description"]').setAttribute("content", "Professional portfolio of Jose Ferrús Aparicio, Agentic Software Engineer specialized in service-oriented architectures and use of AI agents for software generation. Available for remote work in Spain and hybrid or on-site in Valencia.");
+        document.title = "Jose Ferrús Aparicio | Full Stack Software Engineer (Go, Angular, SQL) | Development driven by Agentic Workflows | Google Cloud Ecosystem";
+        document.querySelector('meta[name="description"]').setAttribute("content", "Professional portfolio of Jose Ferrús Aparicio, Full Stack Software Engineer (Go, Angular, SQL) with development driven by Agentic Workflows and Google Cloud Ecosystem. Available for remote work in Spain and hybrid or on-site in Valencia.");
     } else if (lang === 'ca') {
-        document.title = "Jose Ferrús Aparicio | Agentic Software Engineer - Disponible per a treball remot";
-        document.querySelector('meta[name="description"]').setAttribute("content", "Portfoli professional de Jose Ferrús Aparicio, Agentic Software Engineer especialitzat en arquitectures orientades a serveis i ús d'agents d'IA per a la generació de programari. Disponible per a treball remot a Espanya i híbrid o presencial a València.");
+        document.title = "Jose Ferrús Aparicio | Full Stack Software Engineer (Go, Angular, SQL) | Desenvolupament impulsat per fluxos agèntics (Agentic Workflows) | Ecosistema Google Cloud";
+        document.querySelector('meta[name="description"]').setAttribute("content", "Portfoli professional de Jose Ferrús Aparicio, Full Stack Software Engineer (Go, Angular, SQL) amb desenvolupament impulsat per fluxos agèntics (Agentic Workflows) i ecosistema Google Cloud. Disponible per a treball remot a Espanya i híbrid o presencial a València.");
     } else {
-        document.title = "Jose Ferrús Aparicio | Agentic Software Engineer - Disponible para trabajo remoto";
-        document.querySelector('meta[name="description"]').setAttribute("content", "Portfolio profesional de Jose Ferrús Aparicio, Agentic Software Engineer especializado en arquitecturas orientadas a servicios y uso de agentes de IA para la generación de software. Disponible para trabajo remoto en España e híbrido o presencial en Valencia.");
+        document.title = "Jose Ferrús Aparicio | Full Stack Software Engineer (Go, Angular, SQL) | Desarrollo impulsado por flujos agénticos (Agentic Workflows) | Ecosistema Google Cloud";
+        document.querySelector('meta[name="description"]').setAttribute("content", "Portfolio profesional de Jose Ferrús Aparicio, Full Stack Software Engineer (Go, Angular, SQL) con desarrollo impulsado por flujos agénticos (Agentic Workflows) y ecosistema Google Cloud. Disponible para trabajo remoto en España e híbrido o presencial en Valencia.");
     }
 }
 
