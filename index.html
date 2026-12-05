@@ -84,6 +84,7 @@
                 <li><a href="#experience" data-i18n="nav.experience">Experiencia</a></li>
                 <li><a href="#education" data-i18n="nav.education">Educación</a></li>
                 <li><a href="#skills" data-i18n="nav.skills">Habilidades</a></li>
+                <li><a href="#projects" data-i18n="nav.projects">Proyectos</a></li>
             </ul>
             <div class="lang-selector">
                 <button onclick="setLanguage('es')" class="lang-btn" title="Castellano">🇪🇸</button>
@@ -297,6 +298,37 @@
                         </div>
                     </div>
                 </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section section-hidden">
+            <h2 class="section-title" data-i18n="section.projects">Proyectos</h2>
+            <div class="project-grid">
+                <article class="glass-card project-card">
+                    <div class="project-icon blue-text">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+                            <path d="M9 7h6" />
+                            <path d="M9 11h6" />
+                        </svg>
+                    </div>
+                    <h3 data-i18n="project1.title">Test de Informática — Exámenes A1 (GVA)</h3>
+                    <p class="project-desc" data-i18n="project1.desc">Mini webapp para practicar con exámenes reales de la oposición A1 de la Generalitat Valenciana.</p>
+                    <p class="project-meta" data-i18n="project1.meta">3 exámenes · corrección al final · 3 fallos = −1 acierto</p>
+                    <span class="badge" data-i18n="project1.tags">HTML5 · CSS3 · JavaScript</span>
+                    <a href="./mini-webapps/examenes-A1-gva-informática.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary project-cta">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                            <polyline points="15 3 21 3 21 9"></polyline>
+                            <line x1="10" y1="14" x2="21" y2="3"></line>
+                        </svg>
+                        <span data-i18n="project1.cta">Abrir la webapp</span>
+                    </a>
+                </article>
             </div>
         </section>
     </main>

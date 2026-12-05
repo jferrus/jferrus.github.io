@@ -37,6 +37,13 @@ const translations = {
         "tech.db.desc": "MySQL, PostgreSQL, Oracle, Git, Antigravity, Opencode, GitHub Copilot, Jira, Linux",
         "tech.soft": "Competencias Corporativas",
         "tech.soft.desc": "Adaptación a nuevas herramientas, autonomía, gestión del tiempo y traducción de requisitos de negocio",
+        "nav.projects": "Proyectos",
+        "section.projects": "Proyectos",
+        "project1.title": "Test de Informática — Exámenes A1 (GVA)",
+        "project1.desc": "Mini webapp para practicar con exámenes reales de anteriores convocatorias de la oposición A1 de la Generalitat Valenciana. Permite elegir entre 3 exámenes, responder con navegación libre mediante un mapa de respuestas y dejar preguntas sin responder, con la corrección y la nota final al terminar.",
+        "project1.meta": "3 exámenes · corrección al final · 3 fallos = −1 acierto",
+        "project1.tags": "HTML5 · CSS3 · JavaScript",
+        "project1.cta": "Abrir la webapp",
         "footer.text": " Jose Ferrús Aparicio. Construido con HTML, CSS y JS.",
 
     },
@@ -79,6 +86,13 @@ const translations = {
         "tech.db.desc": "MySQL, PostgreSQL, Oracle, Git, Antigravity, Opencode, GitHub Copilot, Jira, Linux",
         "tech.soft": "Corporate Competencies",
         "tech.soft.desc": "Adaptation to new tools, autonomy, time management and business requirements translation",
+        "nav.projects": "Projects",
+        "section.projects": "Projects",
+        "project1.title": "Computer Science Quiz — A1 Exams (GVA)",
+        "project1.desc": "Mini webapp to practice with real past papers from previous A1 civil service exams (Valencian Government). Choose between 3 exams, answer freely using an answer map, leave questions unanswered, and get your grading and final score at the end.",
+        "project1.meta": "3 exams · graded at the end · 3 wrong answers = −1 correct one",
+        "project1.tags": "HTML5 · CSS3 · JavaScript",
+        "project1.cta": "Open the webapp",
         "footer.text": " Jose Ferrús Aparicio. Built with HTML, CSS & JS."
     },
     ca: {
@@ -120,6 +134,13 @@ const translations = {
         "tech.db.desc": "MySQL, PostgreSQL, Oracle, Git, Antigravity, Opencode, GitHub Copilot, Jira, Linux",
         "tech.soft": "Competències Corporatives",
         "tech.soft.desc": "Adaptació a noves eines, autonomia, gestió del temps i traducció de requisits de negoci",
+        "nav.projects": "Projectes",
+        "section.projects": "Projectes",
+        "project1.title": "Test d'Informàtica — Exàmens A1 (GVA)",
+        "project1.desc": "Mini webapp per a practicar amb exàmens reals de convocatòries anteriors de l'oposició A1 de la Generalitat Valenciana. Permet triar entre 3 exàmens, respondre amb navegació lliure mitjançant un mapa de respostes i deixar preguntes sense respondre, amb la correcció i la nota final en finalitzar.",
+        "project1.meta": "3 exàmens · correcció al final · 3 falles = −1 encert",
+        "project1.tags": "HTML5 · CSS3 · JavaScript",
+        "project1.cta": "Obrir la webapp",
         "footer.text": " Jose Ferrús Aparicio. Construït amb HTML, CSS i JS."
 
     }
