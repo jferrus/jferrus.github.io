@@ -44,6 +44,11 @@ const translations = {
         "project1.meta": "3 exámenes · corrección al final · 3 fallos = −1 acierto",
         "project1.tags": "HTML5 · CSS3 · JavaScript",
         "project1.cta": "Abrir la webapp",
+        "project2.title": "Test de Informática — Exámenes A1 (Estado)",
+        "project2.desc": "Mini webapp para practicar con exámenes reales de anteriores convocatorias de la oposición A1 del Estado. Permite elegir entre 11 exámenes (temario general, específico y pruebas de 2018 a 2025), responder con navegación libre mediante un mapa de respuestas y dejar preguntas sin responder, con la corrección y la nota final al terminar.",
+        "project2.meta": "11 exámenes · 760 preguntas · corrección al final · 3 fallos = −1 acierto",
+        "project2.tags": "HTML5 · CSS3 · JavaScript",
+        "project2.cta": "Abrir la webapp",
         "footer.text": " Jose Ferrús Aparicio. Construido con HTML, CSS y JS.",
 
     },
@@ -93,6 +98,11 @@ const translations = {
         "project1.meta": "3 exams · graded at the end · 3 wrong answers = −1 correct one",
         "project1.tags": "HTML5 · CSS3 · JavaScript",
         "project1.cta": "Open the webapp",
+        "project2.title": "Computer Science Quiz — A1 Exams (Spain's Civil Service)",
+        "project2.desc": "Mini webapp to practice with real past papers from previous A1 civil service exams (National Government). Choose between 11 exams (general and specific syllabus, papers from 2018 to 2025), answer freely using an answer map, leave questions unanswered, and get your grading and final score at the end.",
+        "project2.meta": "11 exams · 760 questions · graded at the end · 3 wrong answers = −1 correct one",
+        "project2.tags": "HTML5 · CSS3 · JavaScript",
+        "project2.cta": "Open the webapp",
         "footer.text": " Jose Ferrús Aparicio. Built with HTML, CSS & JS."
     },
     ca: {
@@ -141,6 +151,11 @@ const translations = {
         "project1.meta": "3 exàmens · correcció al final · 3 falles = −1 encert",
         "project1.tags": "HTML5 · CSS3 · JavaScript",
         "project1.cta": "Obrir la webapp",
+        "project2.title": "Test d'Informàtica — Exàmens A1 (Estat)",
+        "project2.desc": "Mini webapp per a practicar amb exàmens reals de convocatòries anteriors de l'oposició A1 de l'Estat. Permet triar entre 11 exàmens (temari general, específic i proves de 2018 a 2025), respondre amb navegació lliure mitjançant un mapa de respostes i deixar preguntes sense respondre, amb la correcció i la nota final en finalitzar.",
+        "project2.meta": "11 exàmens · 760 preguntes · correcció al final · 3 falles = −1 encert",
+        "project2.tags": "HTML5 · CSS3 · JavaScript",
+        "project2.cta": "Obrir la webapp",
         "footer.text": " Jose Ferrús Aparicio. Construït amb HTML, CSS i JS."
 
     }
