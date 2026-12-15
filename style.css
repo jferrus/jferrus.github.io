@@ -363,8 +363,8 @@ main {
 }
 
 .title {
-    font-size: clamp(1.1rem, 2vw, 1.45rem);
-    line-height: 1.45;
+    font-size: clamp(1.2rem, 2.8vw, 1.85rem);
+    line-height: 1.35;
     font-weight: 600;
     color: var(--text-muted);
     margin-bottom: 1.5rem;
