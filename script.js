@@ -30,14 +30,14 @@ function setLanguage(lang) {
     // Actualizar título y meta tags si lo deseas
     // (Opcional, pero recomendado para SEO)
     if (lang === 'en') {
-        document.title = "Jose Ferrús Aparicio | Full Stack Software Engineer with AI Agents";
-        document.querySelector('meta[name="description"]').setAttribute("content", "Professional portfolio of Jose Ferrús Aparicio, Full Stack Software Engineer with AI Agents specialized in service-oriented architectures. Available for remote work in Spain and hybrid or on-site in Valencia.");
+        document.title = "Jose Ferrús Aparicio | IT Support Technician";
+        document.querySelector('meta[name="description"]').setAttribute("content", "Professional portfolio of Jose Ferrús Aparicio, IT Support Technician specialized in incident resolution, user support, and ticketing management (Jira and Linux). Available for remote work in Spain and hybrid or on-site in Valencia.");
     } else if (lang === 'ca') {
-        document.title = "Jose Ferrús Aparicio | Full Stack Software Engineer with AI Agents";
-        document.querySelector('meta[name="description"]').setAttribute("content", "Portfoli professional de Jose Ferrús Aparicio, Full Stack Software Engineer with AI Agents especialitzat en arquitectures orientades a serveis. Disponible per a treball remot a Espanya i híbrid o presencial a València.");
+        document.title = "Jose Ferrús Aparicio | Tècnic de suport IT";
+        document.querySelector('meta[name="description"]').setAttribute("content", "Portfoli professional de Jose Ferrús Aparicio, Tècnic de suport IT especialitzat en resolució d'incidències, atenció a usuaris i gestió de ticketing (Jira i Linux). Disponible per a treball remot a Espanya i híbrid o presencial a València.");
     } else {
-        document.title = "Jose Ferrús Aparicio | Full Stack Software Engineer with AI Agents";
-        document.querySelector('meta[name="description"]').setAttribute("content", "Portfolio profesional de Jose Ferrús Aparicio, Full Stack Software Engineer with AI Agents especializado en arquitecturas orientadas a servicios. Disponible para trabajo remoto en España e híbrido o presencial en Valencia.");
+        document.title = "Jose Ferrús Aparicio | Técnico de soporte IT";
+        document.querySelector('meta[name="description"]').setAttribute("content", "Portfolio profesional de Jose Ferrús Aparicio, Técnico de soporte IT especializado en resolución de incidencias, atención a usuarios y gestión de ticketing (Jira y Linux). Disponible para trabajo remoto en España e híbrido o presencial en Valencia.");
     }
 }
 
